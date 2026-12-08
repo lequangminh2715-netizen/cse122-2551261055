@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+}
+
+.the-form{
+    width: 660px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+
+header p {
+    margin: 0;
+}
+
+form {
+    padding: 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.xac-nhan {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content:center;
+    margin: 16px 0;
+}
+
+.xac-nhan label {
+    font-weight: normal;
+    margin: 0;
+}
+
+.nut {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #0f766e;
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: #e2e8f0;
+    color: #334155;
+}
