@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f6;
+    margin: 0;
+}
+
+.khung-trang {
+    max-width: 1040px;
+    margin: 24px auto;
+    background-color: white;
+}
+
+header {
+    padding: 16px 20px;
+    border-bottom: 2px solid #1668C1;
+}
+
+h1 {
+    color: #1668C1;
+    font-size: 26px;
+    margin: 0;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+}
+
+nav {
+    background-color: #f3f7fb;
+    padding: 16px;
+}
+
+nav h2 {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: gray;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    line-height: 1.9;
+}
+
+nav a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    min-width: 0;
+}
+
+.tieu-de-muc {
+    background-color: #1668C1;
+    color: white;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 3px;
+}
+
+.bai-viet {
+    display: flow-root;
+    padding: 12px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.bai-viet img {
+    float: right;
+    width: 140px;
+    height: auto;
+    margin-left: 16px;
+    border-radius: 5px;
+}
+
+.bai-viet h3 {
+    color: #1668C1;
+    font-size: 16px;
+    margin: 0 0 6px;
+}
+
+.bai-viet p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ve-dau-trang {
+    display: block;
+    text-align: right;
+    color: #1668C1;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.bai-viet img {
+    width: 140px;
+    height: auto;
+    float: right;
+    margin-left: 16px;
+    border-radius: 5px;
+}
