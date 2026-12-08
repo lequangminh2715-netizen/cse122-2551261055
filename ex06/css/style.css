@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+}
+
+.menu-card {
+    width: 600px;
+    margin: 0 auto;
+    padding: 24px 36px 32px;
+    background: #fdf2e2;
+}
+
+.menu-title {
+    margin: 0 0 18px;
+    font-size: 24px;
+    text-align: center;
+    color: #e2612c;
+}
+
+.menu-body {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu-image {
+    width: 140px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.menu-table {
+    flex: 1;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: #333333;
+}
+
+.menu-table th {
+    padding: 8px 10px;
+    background: #e2612c;
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+.menu-table th:first-child {
+    width: 48px;
+    text-align: center;
+}
+
+.menu-table td {
+    padding: 6px 10px;
+}
+
+.menu-table td:first-child {
+    text-align: center;
+}
+
+.menu-table tbody tr:nth-child(even) {
+    background: #f9dfc2;
+}
