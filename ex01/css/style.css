@@ -1,37 +1,54 @@
-   body {
+:root {
+    --mau-nen: #FFFDE7;
+    --mau-vien: #9E9E9E;
+    --mau-do: #D40000;
+    --mau-hong: #FFD9E6;
+    --mau-xanh: #0033CC;
+}
+
+body {
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     margin: 0;
 }
-    h1 {
-        color: #D40000;
-        background-color: #FFD9E6;
-        text-align: center;
-    }
-    p {
+
+.khung-tho {
+    width: 640px;
+    box-sizing: border-box;
+    padding: 24px;
+    background-color: var(--mau-nen);
+    border: 1px solid var(--mau-vien);
     text-align: center;
+}
+
+h1 {
+    font-size: 26px;
+    color: var(--mau-do);
+    background-color: var(--mau-hong);
+    padding: 6px 0;
+    margin: 0 0 20px;
+}
+
+p {
     font-style: italic;
     font-size: 18px;
+    line-height: 1.7;
+    margin: 0;
 }
-    article {
-            width: 640px;
-            box-sizing: border-box;
-            padding: 24px;
-            background-color: #FFFDE7;
-            border: 1px solid #9E9E9E;
-     }
-    .xanh {
-    color: #0033CC;
-    }
 
-    .do {
-    color: #D40000;
-    }
+.kho-xanh {
+    color: var(--mau-xanh);
+}
+
+.kho-do {
+    color: var(--mau-do);
+}
+
 hr {
     width: 55%;
     border: none;
-    border-top: 1px solid #0033CC;
-    margin: 1px auto;
+    border-top: 1px solid var(--mau-xanh);
+    margin: 8px auto;
 }
