@@ -1,0 +1,14 @@
+{
+  "name": "cse122-2551261055",
+  "version": "1.0.0",
+  "description": "CSE122 web programming exercises",
+  "private": true,
+  "author": "Le Quang Minh <2551261055>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lequangminh2715-netizen/cse122-2551261055.git"
+  },
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
