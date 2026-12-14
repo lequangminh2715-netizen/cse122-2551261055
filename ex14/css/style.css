@@ -30,6 +30,7 @@ header h1 {
 .dannhap {
     color: var(--xanh-dam);
     font-style: italic;
+    text-align: center;
     padding: 14px 24px;
     margin: 0;
     border-bottom: 1px solid var(--vien-nhat);
