@@ -1,10 +1,19 @@
+:root {
+    --mau-nen: #0f172a;
+    --mau-chu: #e2e8f0;
+    --mau-chu-phu: #94a3b8;
+    --mau-the: #1e293b;
+    --khoang-cach: 18px;
+    --ban-kinh: 10px;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
-    background-color: #0f172a;
-    color: #e2e8f0;
+    background-color: var(--mau-nen);
+    color: var(--mau-chu);
     font-family: Arial, sans-serif;
     margin: 0;
 }
@@ -26,7 +35,7 @@ header h1 {
 }
 
 header p {
-    color: #94a3b8;
+    color: var(--mau-chu-phu);
     font-size: 14px;
     margin: 0;
 }
@@ -34,19 +43,20 @@ header p {
 .luoi-anh {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
+    gap: var(--khoang-cach);
 }
 
 figure {
-    background-color: #1e293b;
-    border-radius: 10px;
+    background-color: var(--mau-the);
+    border-radius: var(--ban-kinh);
     margin: 0;
     overflow: hidden;
 }
 
 figure img {
     width: 100%;
-    height: 170px;
+    height: auto;
+    aspect-ratio: 400 / 170;
     object-fit: cover;
     display: block;
 }
@@ -54,5 +64,17 @@ figure img {
 figcaption {
     padding: 10px 14px;
     font-size: 14px;
-    color: #e2e8f0;
+    color: var(--mau-chu-phu);
+}
+
+@media (max-width: 768px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
 }
