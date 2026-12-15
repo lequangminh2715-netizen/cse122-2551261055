@@ -45,7 +45,7 @@ Option 2: serve the whole folder locally:
 npm start
 ```
 
-Then visit http://localhost:3000 and pick an exercise.
+Then visit https://localhost:3000 and pick an exercise.
 
 ## Author / Contact
 
