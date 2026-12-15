@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.ung-dung {
+  width: 600px;
+  max-width: 100%;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  background: #6d28d9;
+  color: #FFFFFF;
+  padding: 18px 24px;
+}
+
+header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.thanh-nhap input:focus {
+  border-color: #6d28d9;
+}
+
+.thanh-nhap button {
+  background: #6d28d9;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.thanh-nhap button:hover {
+  background: #5b21b6;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  border-bottom: 1px dashed #ede9fe;
+  cursor: pointer;
+}
+
+li:hover {
+  background: #faf5ff;
+}
+
+.o-kiem {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 2px solid #c4b5fd;
+  flex-shrink: 0;
+}
+
+li.done .o-kiem {
+  background: #6d28d9;
+  border-color: #6d28d9;
+}
+
+.ten-viec {
+  flex: 1;
+  font-size: 15px;
+}
+
+li.done .ten-viec {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.nut-xoa {
+  background: #fde2e2;
+  color: #b91c1c;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-xoa:hover {
+  background: #fecaca;
+}
+
+.chan-trang {
+  padding: 14px 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
