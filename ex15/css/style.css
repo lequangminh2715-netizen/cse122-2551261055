@@ -1,0 +1,123 @@
+:root {
+    --nen-trang: #111827;
+    --nen-man-hinh: #022c22;
+    --chu-man-hinh: #4ade80;
+    --nen-nut-so: #25313f;
+    --nen-nut-phep: #0d6efd;
+    --nen-nut-xoa: #dc2626;
+    --nen-nut-bang: #16a34a;
+    --chu-nut: #f8fafc;
+    --khoang-cach: 10px;
+    --ban-kinh: 10px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #0b1120;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    padding: 16px;
+    background: var(--nen-trang);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    background: var(--nen-man-hinh);
+    color: var(--chu-man-hinh);
+    font-family: "Courier New", Courier, monospace;
+    text-align: right;
+    padding: 14px 16px;
+    border-radius: calc(var(--ban-kinh) + 2px);
+    margin-bottom: 14px;
+}
+
+.phep-tinh {
+    min-height: 24px;
+    font-size: 16px;
+    line-height: 1.4;
+    opacity: 0.85;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.ket-qua {
+    min-height: 42px;
+    font-size: 34px;
+    font-weight: bold;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--khoang-cach);
+}
+
+.nut {
+    padding: 14px 0;
+    border: none;
+    border-radius: var(--ban-kinh);
+    background: var(--nen-nut-so);
+    color: var(--chu-nut);
+    font-size: 18px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.nut:hover {
+    filter: brightness(1.18);
+}
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut:focus-visible {
+    outline: 2px solid var(--chu-man-hinh);
+    outline-offset: 2px;
+}
+
+.nut--phep {
+    background: var(--nen-nut-phep);
+}
+
+.nut--xoa {
+    background: var(--nen-nut-xoa);
+}
+
+.nut--bang {
+    background: var(--nen-nut-bang);
+    grid-column: span 4;
+}
+
+.nut--khong {
+    grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+    .may-tinh {
+        padding: 12px;
+    }
+
+    .nut {
+        padding: 12px 0;
+        font-size: 16px;
+    }
+}
