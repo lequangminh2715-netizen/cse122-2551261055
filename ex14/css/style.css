@@ -52,8 +52,7 @@ header h1 {
 .the img {
     display: block;
     width: 100%;
-    height: auto;
-    aspect-ratio: 400 / 150;
+    height: 150px;
     object-fit: cover;
     border-bottom: 3px solid var(--xanh-la);
 }
