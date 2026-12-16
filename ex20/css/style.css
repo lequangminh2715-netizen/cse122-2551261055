@@ -147,3 +147,29 @@ main:has(#alpha:checked) #hoa-hong {
 main:has(#wave:checked) #hoa-hong {
     filter: url("#song");
 }
+
+#hoa-hong {
+    transition: filter 300ms, transform 300ms, box-shadow 300ms, opacity 300ms;
+}
+
+@media (max-width: 540px) {
+    .khung-anh {
+        padding: 16px;
+        margin-bottom: 20px;
+    }
+
+    .thanh-nut {
+        gap: 8px;
+    }
+
+    label {
+        padding: 10px 12px;
+        font-size: 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #hoa-hong {
+        transition: none;
+    }
+}
