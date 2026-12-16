@@ -43,3 +43,12 @@ main {
     margin: auto;
     border-radius: 8px;
 }
+
+figcaption {
+    margin-top: 16px;
+    font-size: clamp(24px, 4vw, 36px);
+    font-style: italic;
+    background: linear-gradient(110deg, #b98412 20%, #ffdf66 38%, #fff6cb 50%, #ffd34e 62%, #b98412 80%);
+    background-clip: text;
+    color: transparent;
+}
