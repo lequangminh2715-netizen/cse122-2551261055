@@ -28,3 +28,13 @@ body {
         gap: 20px;
     }
 }
+
+.anh-dia-danh {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    justify-self: center;
+    border-radius: var(--bo-goc);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
