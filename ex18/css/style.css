@@ -23,3 +23,14 @@ h1 span {
     gap: 24px;
     align-items: start;
 }
+
+/* 3. Chữ cái đầu đoạn thứ nhất */
+
+.cot-bai p:first-of-type::first-letter {
+    color: #E65100;
+    font-size: 3rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
+}
