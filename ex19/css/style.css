@@ -1,0 +1,30 @@
+:root {
+    --mau-chu: #222;
+    --mau-tieu-de: #C9A227;
+    --mau-vien: #E07B00;
+    --mau-dia-danh: #c81e25;
+    --bo-goc: 8px;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    color: var(--mau-chu);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.khung-bai {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    align-items: start;
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+@media (max-width: 720px) {
+    .khung-bai {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
