@@ -6,6 +6,8 @@ Trang web giới thiệu bông điên điển vào mùa nước nổi ở Đồn
 
 ## Cài đặt và cách chạy (Installation)
 
+Theo quy chuẩn nộp bài của môn học, tệp `bai18.html` trong đề được nộp dưới tên [`ex18/index.html`](index.html).
+
 Nếu đã có mã nguồn, mở [index.html](index.html) trong thư mục `ex18` bằng trình duyệt. Trang chạy trực tiếp trên máy, không cần cài thư viện hay khởi động máy chủ.
 
 Để tải dự án bằng Git và mở bài 18 trên Windows, chạy các lệnh sau trong PowerShell.
