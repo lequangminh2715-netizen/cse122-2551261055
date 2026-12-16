@@ -1,0 +1,34 @@
+const form = document.getElementById('registration');
+const confirmation = document.getElementById('confirmation');
+
+function clearConfirmation() {
+  confirmation.hidden = true;
+  confirmation.textContent = '';
+}
+
+form.addEventListener('input', (event) => {
+  clearConfirmation();
+  event.target.setCustomValidity('');
+});
+
+form.addEventListener('reset', () => {
+  clearConfirmation();
+  for (const input of form.querySelectorAll('input[type="text"]')) {
+    input.setCustomValidity('');
+  }
+});
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  for (const input of form.querySelectorAll('input[type="text"]')) {
+    if (!input.value.trim()) {
+      input.setCustomValidity('Vui lòng nhập nội dung khác khoảng trắng.');
+      input.reportValidity();
+      return;
+    }
+  }
+
+  const data = new FormData(form);
+  confirmation.hidden = false;
+  confirmation.textContent = `Đăng ký thành công! ${data.get('fullName').trim()} (${data.get('studentId').trim()}), lớp ${data.get('className')}. Kỹ năng yêu thích: ${data.get('skill')}. Email: ${data.get('email')}.`;
+});
