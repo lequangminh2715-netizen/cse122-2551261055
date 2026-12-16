@@ -38,3 +38,11 @@ body {
     border-radius: var(--bo-goc);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
+
+h1 {
+    margin: 0 0 16px;
+    color: var(--mau-tieu-de);
+    font-size: 28px;
+    line-height: 1.25;
+    text-shadow: 1px 1px 0 #fff, 3px 3px 4px rgba(0, 0, 0, 0.28);
+}
