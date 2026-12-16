@@ -9,24 +9,24 @@
   <body>
     <main aria-label="Phòng thí nghiệm hiệu ứng ảnh">
       <figure class="khung-anh">
-        <img id="hoa-hong" class="gray" src="images/hoahong.gif" alt="Hoa hồng">
+        <img id="hoa-hong" src="images/hoahong.gif" alt="Hoa hồng">
         <figcaption>Special For You</figcaption>
       </figure>
 
-      <div class="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
-        <button type="button" data-effect="gray" aria-pressed="true">Gray</button>
-        <button type="button" data-effect="xray" aria-pressed="false">Xray</button>
-        <button type="button" data-effect="invert" aria-pressed="false">Invert</button>
-        <button type="button" data-effect="fliph" aria-pressed="false">FlipH</button>
-        <button type="button" data-effect="flipv" aria-pressed="false">FlipV</button>
-        <button type="button" data-effect="glow" aria-pressed="false">Glow</button>
-        <button type="button" data-effect="shadow" aria-pressed="false">Shadow</button>
-        <button type="button" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
-        <button type="button" data-effect="dropshadow" aria-pressed="false">DropShadow</button>
-        <button type="button" data-effect="blur" aria-pressed="false">Blur</button>
-        <button type="button" data-effect="wave" aria-pressed="false">Wave</button>
-        <button type="button" data-effect="mask" aria-pressed="false">Mask</button>
-        <button type="button" data-effect="alpha" aria-pressed="false">Alpha</button>
+      <div class="thanh-nut" role="radiogroup" aria-label="Chọn hiệu ứng ảnh">
+        <label><input type="radio" name="effect" id="gray" checked>Gray</label>
+        <label><input type="radio" name="effect" id="xray">Xray</label>
+        <label><input type="radio" name="effect" id="invert">Invert</label>
+        <label><input type="radio" name="effect" id="fliph">FlipH</label>
+        <label><input type="radio" name="effect" id="flipv">FlipV</label>
+        <label><input type="radio" name="effect" id="glow">Glow</label>
+        <label><input type="radio" name="effect" id="shadow">Shadow</label>
+        <label><input type="radio" name="effect" id="bold-shadow">Bold Shadow</label>
+        <label><input type="radio" name="effect" id="dropshadow">DropShadow</label>
+        <label><input type="radio" name="effect" id="blur">Blur</label>
+        <label><input type="radio" name="effect" id="wave">Wave</label>
+        <label><input type="radio" name="effect" id="mask">Mask</label>
+        <label><input type="radio" name="effect" id="alpha">Alpha</label>
       </div>
 
       <svg width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
