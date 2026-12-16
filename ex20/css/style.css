@@ -95,3 +95,15 @@ label:has(input:focus-visible) {
     outline: 3px solid #ffdf66;
     outline-offset: 3px;
 }
+
+main:has(#gray:checked) #hoa-hong {
+    filter: grayscale(1);
+}
+
+main:has(#xray:checked) #hoa-hong {
+    filter: grayscale(1) invert(1) contrast(1.4);
+}
+
+main:has(#invert:checked) #hoa-hong {
+    filter: invert(1);
+}
