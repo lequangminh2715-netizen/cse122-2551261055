@@ -46,3 +46,24 @@ h1 {
     line-height: 1.25;
     text-shadow: 1px 1px 0 #fff, 3px 3px 4px rgba(0, 0, 0, 0.28);
 }
+
+.noi-dung {
+    border: 2px dashed var(--mau-vien);
+    border-radius: var(--bo-goc);
+    padding: 20px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.noi-dung p {
+    margin: 0;
+}
+
+.noi-dung p + p {
+    margin-top: 14px;
+}
+
+.dia-danh {
+    color: var(--mau-dia-danh);
+    font-weight: bold;
+}
