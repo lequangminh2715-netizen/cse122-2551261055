@@ -107,3 +107,11 @@ main:has(#xray:checked) #hoa-hong {
 main:has(#invert:checked) #hoa-hong {
     filter: invert(1);
 }
+
+main:has(#fliph:checked) #hoa-hong {
+    transform: scaleX(-1);
+}
+
+main:has(#flipv:checked) #hoa-hong {
+    transform: scaleY(-1);
+}
