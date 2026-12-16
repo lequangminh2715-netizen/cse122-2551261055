@@ -143,3 +143,7 @@ main:has(#mask:checked) #hoa-hong {
 main:has(#alpha:checked) #hoa-hong {
     opacity: 0.45;
 }
+
+main:has(#wave:checked) #hoa-hong {
+    filter: url("#song");
+}
