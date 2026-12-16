@@ -34,3 +34,79 @@ h1 span {
     line-height: 0.85;
     padding: 0.1rem 0.35rem 0 0;
 }
+
+/* 4. Nền trang, văn bản, hình ảnh và danh sách đặc sản */
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #fffdf7;
+    font-family: 'Times New Roman', Times, serif;
+    color: #2c2c2c;
+}
+
+.khung-bai {
+    max-width: 840px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
+}
+
+.cot-bai p {
+    margin: 0 0 14px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.hinh-anh img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+aside.huong-vi {
+    margin-top: 22px;
+    border: 2px solid #2E7D32;
+    background-color: #f4fbf4;
+    border-radius: 8px;
+    padding: 16px 22px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+aside.huong-vi h2 {
+    margin: 0 0 12px;
+    color: #2E7D32;
+    font-style: italic;
+    font-size: 18px;
+}
+
+aside.huong-vi ul {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 32px;
+    line-height: 1.85;
+    font-size: 14.5px;
+}
+
+aside.huong-vi li {
+    break-inside: avoid;
+}
+
+@media (max-width: 640px) {
+    .khung-bai {
+        padding: 20px 16px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    aside.huong-vi ul {
+        columns: 1;
+    }
+}
