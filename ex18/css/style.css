@@ -1,7 +1,16 @@
+:root {
+    --mau-cam: #E65100;
+    --mau-xanh: #2E7D32;
+    --nen-trang: #fffdf7;
+    --nen-khung: #ffffff;
+    --nen-danh-sach: #f4fbf4;
+    --mau-chu: #2c2c2c;
+}
+
 /* 1. Tiêu đề chính */
 
 h1 {
-    color: #E65100;
+    color: var(--mau-cam);
     font-size: 30px;
     font-weight: bold;
     margin: 0 0 20px;
@@ -27,7 +36,7 @@ h1 span {
 /* 3. Chữ cái đầu đoạn thứ nhất */
 
 .cot-bai p:first-of-type::first-letter {
-    color: #E65100;
+    color: var(--mau-cam);
     font-size: 3rem;
     font-weight: bold;
     float: left;
@@ -40,15 +49,15 @@ h1 span {
 body {
     margin: 0;
     padding: 32px 16px;
-    background-color: #fffdf7;
+    background-color: var(--nen-trang);
     font-family: 'Times New Roman', Times, serif;
-    color: #2c2c2c;
+    color: var(--mau-chu);
 }
 
 .khung-bai {
     max-width: 840px;
     margin: 0 auto;
-    background-color: #ffffff;
+    background-color: var(--nen-khung);
     padding: 28px 32px;
     border-radius: 10px;
     box-shadow: 0 10px 26px rgba(0, 0, 0, 0.08);
@@ -70,8 +79,8 @@ body {
 
 aside.huong-vi {
     margin-top: 22px;
-    border: 2px solid #2E7D32;
-    background-color: #f4fbf4;
+    border: 2px solid var(--mau-xanh);
+    background-color: var(--nen-danh-sach);
     border-radius: 8px;
     padding: 16px 22px;
     font-family: Arial, Helvetica, sans-serif;
@@ -79,7 +88,7 @@ aside.huong-vi {
 
 aside.huong-vi h2 {
     margin: 0 0 12px;
-    color: #2E7D32;
+    color: var(--mau-xanh);
     font-style: italic;
     font-size: 18px;
 }
