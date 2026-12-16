@@ -131,3 +131,15 @@ main:has(#bold-shadow:checked) #hoa-hong {
 main:has(#dropshadow:checked) #hoa-hong {
     filter: drop-shadow(10px 8px 4px #941c43);
 }
+
+main:has(#blur:checked) #hoa-hong {
+    filter: blur(4px);
+}
+
+main:has(#mask:checked) #hoa-hong {
+    mask-image: radial-gradient(circle, black 35%, transparent 70%);
+}
+
+main:has(#alpha:checked) #hoa-hong {
+    opacity: 0.45;
+}
