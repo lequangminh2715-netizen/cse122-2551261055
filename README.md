@@ -12,19 +12,24 @@ A collection of weekly web programming exercises for the CSE122 course, implemen
 
 ```
 cse122-2551261055/
-├── ex01/
-│   ├── index.html
-│   └── css/
-│       └── style.css
-├── ex02/
-│   └── ...
-├── ...
-├── ex12/
-│   └── ...
+├── ex01/ … ex12/
 ├── ex14/
-│   └── ...
-└── ex25/
-    └── ...
+├── ex15/
+├── ex16/
+├── ex18/
+├── ex19/
+│   ├── index.html
+│   ├── css/style.css
+│   ├── images/
+│   │   ├── muine.jpg
+│   │   └── mui-ne-page.png
+│   └── README.md
+├── ex20/
+├── ex21/
+├── ex22/
+├── ex23/
+├── ex25/
+└── ex26/
 ```
 
 ## Installation
@@ -45,7 +50,7 @@ Option 2: serve the whole folder locally:
 npm start
 ```
 
-Then visit https://localhost:3000 and pick an exercise.
+Open the local HTTP address printed in the terminal, usually [http://localhost:3000](http://localhost:3000). For example, open [Exercise 19](http://localhost:3000/ex19/) to view the Mũi Né article. If the server selects a different port, use that port instead.
 
 ## Author / Contact
 
