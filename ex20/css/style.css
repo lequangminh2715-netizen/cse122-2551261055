@@ -115,3 +115,19 @@ main:has(#fliph:checked) #hoa-hong {
 main:has(#flipv:checked) #hoa-hong {
     transform: scaleY(-1);
 }
+
+main:has(#glow:checked) #hoa-hong {
+    filter: drop-shadow(0 0 10px #ffda64);
+}
+
+main:has(#shadow:checked) #hoa-hong {
+    box-shadow: 4px 6px 12px #0009;
+}
+
+main:has(#bold-shadow:checked) #hoa-hong {
+    box-shadow: 8px 8px 0 #07090b, 14px 14px 0 #59646c;
+}
+
+main:has(#dropshadow:checked) #hoa-hong {
+    filter: drop-shadow(10px 8px 4px #941c43);
+}
