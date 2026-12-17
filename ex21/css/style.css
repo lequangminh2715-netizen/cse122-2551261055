@@ -63,3 +63,33 @@
     line-height: 1.25;
     text-shadow: 1px 2px 3px #0006;
 }
+
+.menu {
+    padding-top: 12px;
+    background: linear-gradient(var(--do), var(--do-dam));
+}
+
+.menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 16px;
+    border-bottom: 1px solid #ffffff40;
+    color: var(--trang);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+    background: #0002;
+}
+
+.menu a:focus-visible {
+    outline: 3px solid var(--vang);
+    outline-offset: -4px;
+}
