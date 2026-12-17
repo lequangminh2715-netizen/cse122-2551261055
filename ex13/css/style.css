@@ -1,0 +1,29 @@
+:root {
+    --nen-trang: #f1f2f5;
+    --nen-dong-ho: #000000;
+    --nen-loi-chao: #ffffff;
+    --mau-loi-chao: #dc2626;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 16px;
+    background-color: var(--nen-trang);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.khung-chinh {
+    display: grid;
+    width: min(100%, 640px);
+    min-width: 0;
+    gap: clamp(20px, 6vw, 56px);
+    text-align: center;
+}
