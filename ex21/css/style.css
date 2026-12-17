@@ -123,3 +123,44 @@
 .vi-du {
     text-align: center;
 }
+
+.qc {
+    display: grid;
+    align-content: start;
+    gap: 16px;
+    padding: 16px 12px;
+}
+
+.qc img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--vien);
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .cong-thong-tin {
+        grid-template-areas: "banner" "menu" "main" "qc";
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+    }
+
+    .banner,
+    .main,
+    .qc {
+        padding: 16px;
+    }
+
+    .banner h1 {
+        font-size: 19px;
+    }
+
+    .menu {
+        padding-top: 0;
+    }
+
+    .qc {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
