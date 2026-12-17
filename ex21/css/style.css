@@ -40,3 +40,26 @@
 .qc {
     grid-area: qc;
 }
+
+.banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 22px;
+    background: var(--do) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    color: var(--trang);
+}
+
+.banner img {
+    width: 52px;
+    height: 48px;
+    object-fit: contain;
+    font-size: 12px;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.25;
+    text-shadow: 1px 2px 3px #0006;
+}
