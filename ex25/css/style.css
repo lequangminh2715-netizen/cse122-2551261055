@@ -3,29 +3,11 @@ body {
 }
 
 .navbar {
-    --bs-navbar-color: #fff;
+    --bs-navbar-color: rgb(255 255 255 / 75%);
     --bs-navbar-brand-color: #fff;
     --bs-navbar-brand-hover-color: #fff;
     --bs-navbar-hover-color: #fff;
     --bs-navbar-active-color: #fff;
-}
-
-.navbar .nav-link:is(.active, :hover) {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-}
-
-#menu {
-    flex-basis: 100%;
-}
-
-@media (min-width: 64rem) {
-    #menu {
-        display: flex;
-        flex-basis: auto;
-        block-size: auto;
-        transition: none;
-    }
 }
 
 .card-img-top {
