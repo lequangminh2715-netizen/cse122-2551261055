@@ -1,0 +1,42 @@
+:root {
+    --do: #C62828;
+    --do-dam: #8E0000;
+    --trang: #fff;
+    --vien: #dfe3e8;
+    --vang: #ffe28a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.cong-thong-tin {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;
+    background: var(--trang);
+    color: #171717;
+    font: 16px/1.45 Arial, sans-serif;
+}
+
+.banner {
+    grid-area: banner;
+}
+
+.menu {
+    grid-area: menu;
+}
+
+.main {
+    grid-area: main;
+    min-width: 0;
+}
+
+.qc {
+    grid-area: qc;
+}
