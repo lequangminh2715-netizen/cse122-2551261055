@@ -10,6 +10,10 @@ body {
     --bs-navbar-active-color: #fff;
 }
 
+.container {
+    max-width: 1200px;
+}
+
 .card-img-top {
     width: 100%;
     height: 180px;
