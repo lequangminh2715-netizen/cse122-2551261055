@@ -93,3 +93,33 @@
     outline: 3px solid var(--vang);
     outline-offset: -4px;
 }
+
+.main {
+    padding: 22px;
+}
+
+.main h2 {
+    margin: 0 0 12px;
+    color: var(--do);
+    font-size: 24px;
+}
+
+.chu-de {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    margin: 0 0 18px;
+    padding: 10px 16px 10px 36px;
+    border-radius: 6px;
+    background: var(--vang);
+}
+
+.bai-tap {
+    padding: 16px;
+    border: 1px solid var(--vien);
+    border-radius: 6px;
+}
+
+.vi-du {
+    text-align: center;
+}
