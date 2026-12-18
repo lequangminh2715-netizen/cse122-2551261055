@@ -1,8 +1,8 @@
 const form = document.getElementById('frmClb');
-const confirmation = document.getElementById('confirmation');
+const confirmation = document.getElementById('ketQua');
 
 function clearConfirmation() {
-  confirmation.hidden = true;
+  confirmation.classList.add('d-none');
   confirmation.textContent = '';
 }
 
@@ -29,6 +29,6 @@ form.addEventListener('submit', (event) => {
   }
 
   const data = new FormData(form);
-  confirmation.hidden = false;
+  confirmation.classList.remove('d-none');
   confirmation.textContent = `Đăng ký thành công! ${data.get('fullName').trim()} (${data.get('studentId').trim()}), lớp ${data.get('className')}. Kỹ năng yêu thích: ${data.get('kn')}. Email: ${data.get('email')}.`;
 });
