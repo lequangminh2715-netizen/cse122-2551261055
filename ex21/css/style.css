@@ -26,33 +26,18 @@
 
 .banner {
     grid-area: banner;
-}
-
-.menu {
-    grid-area: menu;
-}
-
-.main {
-    grid-area: main;
-    min-width: 0;
-}
-
-.qc {
-    grid-area: qc;
-}
-
-.banner {
     display: flex;
     align-items: center;
     gap: 16px;
     padding: 14px 22px;
-    background: var(--do) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    background: var(--do) url("../images/Nen_banner.jpg") left center / cover no-repeat;
     color: var(--trang);
 }
 
 .banner img {
-    width: 52px;
+    width: 48px;
     height: 48px;
+    border-radius: 50%;
     object-fit: contain;
     font-size: 12px;
 }
@@ -65,6 +50,7 @@
 }
 
 .menu {
+    grid-area: menu;
     padding-top: 12px;
     background: linear-gradient(var(--do), var(--do-dam));
 }
@@ -95,6 +81,8 @@
 }
 
 .main {
+    grid-area: main;
+    min-width: 0;
     padding: 22px;
 }
 
@@ -125,10 +113,16 @@
 }
 
 .qc {
+    grid-area: qc;
     display: grid;
     align-content: start;
     gap: 16px;
     padding: 16px 12px;
+}
+
+.qc a:focus-visible {
+    outline: 3px solid var(--do);
+    outline-offset: 3px;
 }
 
 .qc img {
@@ -162,5 +156,8 @@
 
     .qc {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 416px;
+        width: 100%;
+        justify-self: center;
     }
 }
