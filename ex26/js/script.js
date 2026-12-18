@@ -30,5 +30,5 @@ form.addEventListener('submit', (event) => {
 
   const data = new FormData(form);
   confirmation.hidden = false;
-  confirmation.textContent = `Đăng ký thành công! ${data.get('fullName').trim()} (${data.get('studentId').trim()}), lớp ${data.get('className')}. Kỹ năng yêu thích: ${data.get('skill')}. Email: ${data.get('email')}.`;
+  confirmation.textContent = `Đăng ký thành công! ${data.get('fullName').trim()} (${data.get('studentId').trim()}), lớp ${data.get('className')}. Kỹ năng yêu thích: ${data.get('kn')}. Email: ${data.get('email')}.`;
 });

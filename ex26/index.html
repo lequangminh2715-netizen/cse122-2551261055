@@ -16,19 +16,19 @@
         </h1>
         <div class="card-body p-7">
           <form id="frmClb" class="row g-5" data-bs-validate>
-            <div class="col-12 md:col-6">
+            <div class="col-12 md:col-6 form-field">
               <label class="form-label fw-semibold" for="hoTen">Họ và tên</label>
               <input class="form-control" type="text" id="hoTen" name="fullName" placeholder="Nguyễn Văn A" autocomplete="name" required>
             </div>
-            <div class="col-12 md:col-6">
+            <div class="col-12 md:col-6 form-field">
               <label class="form-label fw-semibold" for="maSv">Mã sinh viên</label>
               <input class="form-control" type="text" id="maSv" name="studentId" placeholder="2251172001" required>
             </div>
-            <div class="col-12 md:col-6">
+            <div class="col-12 md:col-6 form-field">
               <label class="form-label fw-semibold" for="email">Email</label>
               <input class="form-control" type="email" id="email" name="email" placeholder="sv@tlu.edu.vn" autocomplete="email" required>
             </div>
-            <div class="col-12 md:col-6">
+            <div class="col-12 md:col-6 form-field">
               <label class="form-label fw-semibold" for="lop">Lớp</label>
               <select class="form-control" id="lop" name="className">
                 <option>64KTPM1</option>
@@ -37,30 +37,30 @@
                 <option>64HTTT1</option>
               </select>
             </div>
-            <fieldset class="col-12">
-              <legend class="form-label fw-semibold fs-6">Kỹ năng yêu thích</legend>
-              <div class="d-inline-flex align-items-center gap-2 me-3">
-                <input class="radio" type="radio" name="skill" id="html-css" value="HTML5 / CSS3" checked>
-                <label for="html-css">HTML5 / CSS3</label>
-              </div>
-              <div class="d-inline-flex align-items-center gap-2 me-3">
-                <input class="radio" type="radio" name="skill" id="javascript" value="JavaScript">
-                <label for="javascript">JavaScript</label>
-              </div>
-              <div class="d-inline-flex align-items-center gap-2 me-3">
-                <input class="radio" type="radio" name="skill" id="bootstrap" value="Bootstrap 6">
-                <label for="bootstrap">Bootstrap 6</label>
+            <fieldset class="col-12 form-group">
+              <legend class="form-label fw-semibold">Kỹ năng yêu thích</legend>
+              <div class="d-flex flex-wrap gap-7">
+                <div class="form-field">
+                  <input class="radio" type="radio" name="kn" id="html-css" value="HTML5 / CSS3" checked>
+                  <label for="html-css">HTML5 / CSS3</label>
+                </div>
+                <div class="form-field">
+                  <input class="radio" type="radio" name="kn" id="javascript" value="JavaScript">
+                  <label for="javascript">JavaScript</label>
+                </div>
+                <div class="form-field">
+                  <input class="radio" type="radio" name="kn" id="bootstrap" value="Bootstrap 6">
+                  <label for="bootstrap">Bootstrap 6</label>
+                </div>
               </div>
             </fieldset>
-            <div class="col-12">
+            <div class="col-12 form-field">
               <label class="form-label fw-semibold" for="goal">Mục tiêu tham gia</label>
               <textarea class="form-control" id="goal" name="goal" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
             </div>
-            <div class="col-12">
-              <div class="d-flex align-items-center gap-2">
-                <input class="check" type="checkbox" id="commitment" required>
-                <label for="commitment">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
-              </div>
+            <div class="col-12 form-field">
+              <input class="check" type="checkbox" id="commitment" checked required>
+              <label for="commitment">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
             </div>
             <div class="col-12 text-end">
               <button type="reset" class="btn btn-outline me-1">Nhập lại</button>
