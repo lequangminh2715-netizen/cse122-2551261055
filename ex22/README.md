@@ -2,9 +2,11 @@
 
 Bài thực hành dùng biến CSS để định nghĩa hai bảng màu và JavaScript để chuyển giữa chúng bằng một nút gạt.
 
-## Giai đoạn đầu
+## Tiến độ CSS – Phần 1/3
 
 [index.html](index.html) đã có tiêu đề, nút gạt, ba thẻ nội dung và dòng trạng thái. HTML đặt lớp `toi` trên `body` và đặt `aria-checked="true"` cho nút gạt.
+
+[css/style.css](css/style.css) khai báo năm biến màu cho mỗi chế độ, áp dụng màu nền và màu chữ cho trang, đồng thời đặt tiêu đề và nút gạt ở hai đầu thanh trên cùng.
 
 ## Cài đặt và cách chạy (Installation)
 
@@ -18,11 +20,13 @@ Start-Process .\ex22\index.html
 
 1. Mở trang và tìm ba mục **Biến CSS**, **Chuyển đổi bằng JavaScript** và **Chuyển màu mượt**.
 2. Nhấn **Tab** để đưa tiêu điểm đến nút gạt. Nút có tên truy cập **Chế độ tối**.
-3. Đọc dòng trạng thái cuối trang. Ở bước này, dòng chữ mô tả trạng thái ban đầu và nút chưa đổi màu giao diện.
+3. Trang mở ở chế độ tối với nền `#0f172a` và chữ `#e2e8f0`. Để thử bảng màu sáng, mở công cụ nhà phát triển và tạm xóa lớp `toi` khỏi `body`. Nền chuyển sang trắng và chữ chuyển sang `#0f172a`. Tải lại trang để khôi phục trạng thái ban đầu.
 
 ## Phần còn lại
 
-HTML đã khai báo đường dẫn đến `css/style.css` và `js/script.js`. Hai tệp này chưa có trong bản hiện tại. Bước tiếp theo là khai báo bảng màu trong `:root` và `body.toi`, sau đó đồng bộ màu sắc, trạng thái nút và thông báo mỗi lần chuyển chế độ.
+- **CSS 2/3** – Định dạng nút gạt và chấm tròn theo trạng thái sáng, tối.
+- **CSS 3/3** – Hoàn thiện thẻ nội dung, chân trang và hiệu ứng chuyển màu.
+- **JavaScript** – Chưa có `js/script.js`. Nút gạt chưa đổi giao diện và dòng trạng thái chưa tự cập nhật.
 
 ## Tác giả và liên hệ (Author / Contact)
 
