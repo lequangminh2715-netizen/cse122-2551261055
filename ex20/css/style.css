@@ -42,6 +42,7 @@ main {
     height: auto;
     margin: auto;
     border-radius: 8px;
+    transition: filter 300ms, transform 300ms, box-shadow 300ms;
 }
 
 figcaption {
@@ -61,6 +62,7 @@ figcaption {
 }
 
 label {
+    white-space: nowrap;
     position: relative;
     padding: 10px 18px;
     border: 1px solid var(--border);
@@ -138,18 +140,28 @@ main:has(#blur:checked) #hoa-hong {
 
 main:has(#mask:checked) #hoa-hong {
     mask-image: radial-gradient(circle, black 35%, transparent 70%);
+    mask-position: center;
+    mask-repeat: no-repeat;
+    animation: mask-in 300ms ease-out;
+}
+
+@keyframes mask-in {
+    from { mask-size: 220% 220%; }
+    to { mask-size: 100% 100%; }
 }
 
 main:has(#alpha:checked) #hoa-hong {
-    opacity: 0.45;
+    filter: opacity(0.45);
 }
 
 main:has(#wave:checked) #hoa-hong {
     filter: url("#song");
+    animation: wave-in 300ms ease-out;
 }
 
-#hoa-hong {
-    transition: filter 300ms, transform 300ms, box-shadow 300ms, opacity 300ms;
+@keyframes wave-in {
+    from { opacity: 0.65; }
+    to { opacity: 1; }
 }
 
 @media (max-width: 540px) {
@@ -169,7 +181,9 @@ main:has(#wave:checked) #hoa-hong {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    #hoa-hong {
+    #hoa-hong,
+    main:has(#mask:checked, #wave:checked) #hoa-hong {
         transition: none;
+        animation: none;
     }
 }

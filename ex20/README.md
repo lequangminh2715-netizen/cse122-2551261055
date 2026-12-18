@@ -23,16 +23,19 @@ Khi mở trang, ảnh có màu xám và nút **Gray** sáng xanh. Bấm một n�
 | Nút | Kết quả trên ảnh |
 | --- | --- |
 | Gray, Xray, Invert | Chuyển sang thang xám, âm bản đen trắng tương phản cao hoặc đảo màu. |
-| FlipH, FlipV | Lật trái phải hoặc lật trên dưới. |
+| Flip H, FlipV | Lật trái phải hoặc lật trên dưới. |
 | Glow, Shadow, Bold Shadow, DropShadow | Tạo quầng sáng, bóng mềm, bóng đậm nhiều lớp hoặc bóng màu lệch khỏi ảnh. |
-| Blur, Wave | Làm mờ hoặc tạo gợn sóng bằng bộ lọc SVG. |
+| Blur, Wave | Blur làm mờ ảnh bằng CSS. Wave dùng bộ lọc SVG để tạo gợn sóng. |
 | Mask, Alpha | Làm mờ dần ra viền hoặc giảm độ đục của toàn ảnh. |
 
 ## Kiểm tra nhanh
 
-1. Chọn **FlipH** rồi **Blur**. Ảnh trở về hướng ban đầu và chỉ còn hiệu ứng mờ.
+1. Chọn **Flip H** rồi **Blur**. Ảnh trở về hướng ban đầu và chỉ còn hiệu ứng mờ.
 2. Chọn **Wave** rồi **Gray**. Các đường nét hết gợn sóng và chỉ nút **Gray** sáng xanh.
 3. Thu hẹp cửa sổ xuống 375 px. Các nút xuống dòng và vẫn có thể chọn bằng bàn phím.
+4. Chọn **Mask** rồi **Alpha**. Với Mask, phần tâm ảnh vẫn rõ và viền mờ dần. Với Alpha, toàn bộ ảnh có độ đục 45%.
+
+Khi thiết bị bật tùy chọn giảm chuyển động, trang bỏ hiệu ứng chuyển tiếp. Người dùng vẫn chọn được cả 13 chế độ.
 
 ## Cấu trúc thư mục
 
