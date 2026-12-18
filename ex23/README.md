@@ -2,9 +2,11 @@
 
 Thư viện giới thiệu sáu địa danh Việt Nam. Mục tiêu của bài là dùng CSS để phóng to ảnh trong khung khi rê chuột và hiển thị tên địa danh ở đáy ảnh.
 
-## Giai đoạn đầu
+## Tiến độ CSS – Phần 1/3
 
 [index.html](index.html) chứa sáu thẻ `figure`. Mỗi thẻ có một `img` với kích thước và mô tả thay thế, kèm `figcaption` ghi tên địa danh.
+
+[css/style.css](css/style.css) thiết lập màu nền, căn giữa tiêu đề và chia lưới bằng CSS Grid. Các ảnh giữ tỉ lệ gốc nên chiều cao có thể khác nhau.
 
 ## Cài đặt và cách chạy (Installation)
 
@@ -16,7 +18,9 @@ Start-Process .\ex23\index.html
 
 ## Cách sử dụng và kiểm tra (Usage)
 
-Kiểm tra thứ tự chú thích và tên ảnh tương ứng trong thư mục `images/`.
+Thu hẹp cửa sổ trình duyệt để kiểm tra bố cục. Lưới có ba cột từ 769 px, hai cột ở 481–768 px và một cột ở 480 px trở xuống. Khoảng cách giữa các ô là 16 px.
+
+Đối chiếu chú thích với tên ảnh trong thư mục `images/`.
 
 | Chú thích | Tệp ảnh |
 | --- | --- |
@@ -29,7 +33,9 @@ Kiểm tra thứ tự chú thích và tên ảnh tương ứng trong thư mục 
 
 ## Phần còn lại
 
-Nhánh `main` chưa có sáu tệp ảnh của bài 23 nên trình duyệt có thể hiển thị văn bản thay thế. Cần bổ sung ảnh và `css/style.css` để tạo lưới ba cột, khung ảnh cao 180 px, lớp phủ chuyển sắc và hiệu ứng `scale(1.12)` khi rê chuột.
+- **Tài nguyên** – Sáu ảnh đã có trong bản làm việc trên máy. Nếu thư mục `ex23/images/` chưa có trong bản tải về, trình duyệt sẽ hiển thị văn bản thay thế.
+- **CSS 2/3** – Đặt ảnh cao 180 px, dùng `object-fit: cover`, bo góc và thêm bóng cho khung.
+- **CSS 3/3** – Thêm lớp phủ chuyển sắc và hiệu ứng phóng to `scale(1.12)` khi rê chuột.
 
 ## Tác giả và liên hệ (Author / Contact)
 
