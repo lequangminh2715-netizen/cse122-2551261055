@@ -1,4 +1,4 @@
-const form = document.getElementById('registration');
+const form = document.getElementById('frmClb');
 const confirmation = document.getElementById('confirmation');
 
 function clearConfirmation() {

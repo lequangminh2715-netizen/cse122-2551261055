@@ -15,23 +15,22 @@
           Đăng ký Câu lạc bộ Lập trình Web
         </h1>
         <div class="card-body p-7">
-          <form class="row g-3" id="registration">
+          <form id="frmClb" class="row g-5" data-bs-validate>
             <div class="col-12 md:col-6">
-              <label class="form-label fw-semibold" for="full-name">Họ và tên</label>
-              <input class="form-control" type="text" id="full-name" name="fullName" placeholder="Nguyễn Văn A" autocomplete="name" required>
+              <label class="form-label fw-semibold" for="hoTen">Họ và tên</label>
+              <input class="form-control" type="text" id="hoTen" name="fullName" placeholder="Nguyễn Văn A" autocomplete="name" required>
             </div>
             <div class="col-12 md:col-6">
-              <label class="form-label fw-semibold" for="student-id">Mã sinh viên</label>
-              <input class="form-control" type="text" id="student-id" name="studentId" placeholder="2251172001" required>
+              <label class="form-label fw-semibold" for="maSv">Mã sinh viên</label>
+              <input class="form-control" type="text" id="maSv" name="studentId" placeholder="2251172001" required>
             </div>
             <div class="col-12 md:col-6">
               <label class="form-label fw-semibold" for="email">Email</label>
               <input class="form-control" type="email" id="email" name="email" placeholder="sv@tlu.edu.vn" autocomplete="email" required>
             </div>
             <div class="col-12 md:col-6">
-              <label class="form-label fw-semibold" for="class-name">Lớp</label>
-              <select class="form-control" id="class-name" name="className" required>
-                <option value="" selected disabled>Chọn lớp</option>
+              <label class="form-label fw-semibold" for="lop">Lớp</label>
+              <select class="form-control" id="lop" name="className">
                 <option>64KTPM1</option>
                 <option>64KTPM2</option>
                 <option>64CNTT1</option>
