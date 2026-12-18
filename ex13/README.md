@@ -2,9 +2,10 @@
 
 Mục tiêu của bài là hiển thị giờ hệ thống theo định dạng `hh:mm:ss` bằng ảnh LED 7 thanh và thay đổi lời chào theo thời điểm trong ngày.
 
-## Giai đoạn đầu
+## Tiến độ – Hoàn thành khung HTML và CSS tổng thể
 
-- [index.html](index.html) chia mặt đồng hồ thành ba cặp chữ số giờ, phút và giây, ngăn cách bằng hai dấu hai chấm. Bên dưới là lời chào mặc định “Xin chào!”.
+- [index.html](index.html) hiển thị `--:--:--` và lời chào “Xin chào!”. Đây là trạng thái chờ, đồng hồ chưa đọc giờ hệ thống.
+- Mẫu `<template id="mau-led">` chứa ba cặp chữ số giờ, phút, giây và hai dấu hai chấm. Mỗi cặp có vị trí riêng cho hàng chục và hàng đơn vị. Trình duyệt chưa tải ảnh trong mẫu nên không hiện biểu tượng ảnh lỗi.
 - [css/style.css](css/style.css) khai báo các biến màu, đặt nền xám nhạt và căn giữa khung chính có chiều rộng tối đa 640 px.
 
 ## Cài đặt và cách chạy (Installation)
@@ -19,13 +20,13 @@ Start-Process .\ex13\index.html
 
 1. Mở trang và kiểm tra vị trí của đồng hồ cùng lời chào trên nền xám nhạt.
 2. Thu hẹp cửa sổ trình duyệt. Khung chính co theo chiều rộng màn hình và vẫn nằm giữa trang.
-3. Ở giai đoạn này, trình duyệt có thể hiển thị biểu tượng ảnh bị thiếu cùng các ký tự thay thế `0` và `:`. Đồng hồ chưa chạy và lời chào chưa thay đổi theo giờ.
+3. Mở công cụ nhà phát triển, tìm `#mau-led` trong thẻ **Elements** và kiểm tra sáu ảnh `.chu-so` cùng hai ảnh `.hai-cham`.
 
 ## Phần còn lại
 
 - Bổ sung mười ảnh chữ số từ `images/00.gif` đến `images/09.gif` và ảnh dấu hai chấm nhấp nháy `images/haicham.gif`.
 - Hoàn thiện nền đen của mặt đồng hồ và định dạng khung lời chào.
-- Viết `js/script.js` để đọc giờ hệ thống, tách hàng chục và hàng đơn vị, cập nhật ảnh mỗi giây bằng `setInterval` và chọn lời chào phù hợp.
+- Tạo `js/script.js` và nạp trước thẻ đóng `body`. Khi ảnh sẵn sàng, chèn nội dung mẫu vào `#mat-dong-ho`, cập nhật nhãn thời gian cho trình đọc màn hình, tách chữ số và cập nhật đồng hồ mỗi giây bằng `setInterval`. Lời chào sẽ thay đổi theo giờ hệ thống.
 
 ## Tác giả và liên hệ (Author / Contact)
 
