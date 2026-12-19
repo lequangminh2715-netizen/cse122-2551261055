@@ -2,11 +2,11 @@
 
 Thư viện giới thiệu sáu địa danh Việt Nam. Mục tiêu của bài là dùng CSS để phóng to ảnh trong khung khi rê chuột và hiển thị tên địa danh ở đáy ảnh.
 
-## Tiến độ CSS – Phần 1/3
+## Giao diện – Hoàn thành CSS
 
 [index.html](index.html) chứa sáu thẻ `figure`. Mỗi thẻ có một `img` với kích thước và mô tả thay thế, kèm `figcaption` ghi tên địa danh.
 
-[css/style.css](css/style.css) thiết lập màu nền, căn giữa tiêu đề và chia lưới bằng CSS Grid. Các ảnh giữ tỉ lệ gốc nên chiều cao có thể khác nhau.
+[css/style.css](css/style.css) thiết lập màu nền, căn giữa tiêu đề và chia lưới bằng CSS Grid. Mỗi khung ảnh cao 180 px, bo góc 12 px và có bóng nhẹ. Thuộc tính `object-fit: cover` giữ đúng tỉ lệ ảnh và cắt phần thừa. Tên địa danh nằm trên nền chuyển sắc đen ở đáy khung.
 
 ## Cài đặt và cách chạy (Installation)
 
@@ -20,6 +20,8 @@ Start-Process .\ex23\index.html
 
 Thu hẹp cửa sổ trình duyệt để kiểm tra bố cục. Lưới có ba cột từ 769 px, hai cột ở 481–768 px và một cột ở 480 px trở xuống. Khoảng cách giữa các ô là 16 px.
 
+Rê chuột lên ảnh để phóng to 1,12 lần trong khung. Tên địa danh đứng yên và các ô bên cạnh không dịch chuyển. Khi bật giảm chuyển động trên thiết bị, ảnh giữ nguyên kích thước. Trên màn hình cảm ứng, tên địa danh luôn hiển thị mà không cần chạm.
+
 Đối chiếu chú thích với tên ảnh trong thư mục `images/`.
 
 | Chú thích | Tệp ảnh |
@@ -30,12 +32,6 @@ Thu hẹp cửa sổ trình duyệt để kiểm tra bố cục. Lưới có ba 
 | Fansipan | `4-fansipan.jpg` |
 | Đồng bằng sông Cửu Long | `5-mekong.jpg` |
 | Động Phong Nha | `6-phong-nha.jpg` |
-
-## Phần còn lại
-
-- **Tài nguyên** – Sáu ảnh đã có trong bản làm việc trên máy. Nếu thư mục `ex23/images/` chưa có trong bản tải về, trình duyệt sẽ hiển thị văn bản thay thế.
-- **CSS 2/3** – Đặt ảnh cao 180 px, dùng `object-fit: cover`, bo góc và thêm bóng cho khung.
-- **CSS 3/3** – Thêm lớp phủ chuyển sắc và hiệu ứng phóng to `scale(1.12)` khi rê chuột.
 
 ## Tác giả và liên hệ (Author / Contact)
 
