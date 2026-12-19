@@ -10,26 +10,26 @@
   <body>
     <main class="khung-chinh" aria-label="Đồng hồ số điện tử">
       <div class="dong-ho" role="timer" aria-label="Đồng hồ chưa cập nhật thời gian">
-        <span id="mat-dong-ho">--:--:--</span>
+        <span id="mat-dong-ho" aria-hidden="true">
+          <span class="cap-so" id="gio">
+            <img class="chu-so" id="gio-chuc" src="images/00.gif" width="80" height="144" alt="0">
+            <img class="chu-so" id="gio-don-vi" src="images/00.gif" width="80" height="144" alt="0">
+          </span>
+          <img class="hai-cham" src="images/haicham.gif" width="32" height="144" alt=":">
+          <span class="cap-so" id="phut">
+            <img class="chu-so" id="phut-chuc" src="images/00.gif" width="80" height="144" alt="0">
+            <img class="chu-so" id="phut-don-vi" src="images/00.gif" width="80" height="144" alt="0">
+          </span>
+          <img class="hai-cham" src="images/haicham.gif" width="32" height="144" alt=":">
+          <span class="cap-so" id="giay">
+            <img class="chu-so" id="giay-chuc" src="images/00.gif" width="80" height="144" alt="0">
+            <img class="chu-so" id="giay-don-vi" src="images/00.gif" width="80" height="144" alt="0">
+          </span>
+        </span>
       </div>
       <p class="loi-chao" id="loi-chao" role="status">Xin chào!</p>
     </main>
 
-    <template id="mau-led">
-      <span class="cap-so" id="gio">
-        <img class="chu-so" id="gio-chuc" src="images/00.gif" alt="0">
-        <img class="chu-so" id="gio-don-vi" src="images/00.gif" alt="0">
-      </span>
-      <img class="hai-cham" src="images/haicham.gif" alt=":">
-      <span class="cap-so" id="phut">
-        <img class="chu-so" id="phut-chuc" src="images/00.gif" alt="0">
-        <img class="chu-so" id="phut-don-vi" src="images/00.gif" alt="0">
-      </span>
-      <img class="hai-cham" src="images/haicham.gif" alt=":">
-      <span class="cap-so" id="giay">
-        <img class="chu-so" id="giay-chuc" src="images/00.gif" alt="0">
-        <img class="chu-so" id="giay-don-vi" src="images/00.gif" alt="0">
-      </span>
-    </template>
+    <script src="js/script.js"></script>
   </body>
 </html>

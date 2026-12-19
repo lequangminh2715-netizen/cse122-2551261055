@@ -27,3 +27,40 @@ body {
     gap: clamp(20px, 6vw, 56px);
     text-align: center;
 }
+
+.dong-ho {
+    background: var(--nen-dong-ho);
+    border-radius: 16px;
+    padding: 5% 6%;
+}
+
+#mat-dong-ho {
+    display: grid;
+    grid-template-columns: 5fr 1fr 5fr 1fr 5fr;
+    gap: 1%;
+    align-items: center;
+}
+
+.cap-so {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4%;
+}
+
+.cap-so, .dong-ho img {
+    min-width: 0;
+}
+
+.dong-ho img {
+    width: 100%;
+    height: auto;
+}
+
+.loi-chao {
+    margin: 0 6%;
+    padding: 3% 0;
+    border-radius: 16px;
+    background: var(--nen-loi-chao);
+    color: var(--mau-loi-chao);
+    font-size: clamp(1.5rem, 9vw, 4rem);
+}
