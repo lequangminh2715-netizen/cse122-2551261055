@@ -1,0 +1,34 @@
+:root {
+    --destination-focus: #a51d32;
+    --focus-offset: 3px;
+}
+
+.card-img-top {
+    height: 175px;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--destination-focus);
+    outline-offset: var(--focus-offset);
+}
+
+@media (max-width: 36rem) {
+    .card-body button,
+    .accordion-header {
+        min-height: 44px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --destination-focus: #ff9da9;
+    }
+}
