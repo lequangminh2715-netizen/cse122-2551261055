@@ -8,6 +8,8 @@ Biểu mẫu dùng Bootstrap 6.0.0-alpha.2 để sinh viên nhập thông tin, c
 2. Các trường dùng `form-field` để căn nhãn. Nhóm kỹ năng cho phép chọn một trong ba lựa chọn. Mặc định trang chọn **HTML5 / CSS3** và tích ô cam kết.
 3. [css/style.css](css/style.css) giới hạn chiều rộng Card ở 720px và cho phép nội dung dài trong `#ketQua` xuống dòng. Hai nút **Nhập lại** và **Đăng ký ngay** dùng kiểu nút nền đặc của Bootstrap.
 
+Trang dùng chế độ màu sáng hoặc tối của thiết bị. Khi chiều rộng màn hình không quá 30 rem, hai nút xếp dọc và chiếm hết chiều rộng hàng. Dùng **Tab** để kiểm tra viền tiêu điểm trên từng nút.
+
 ## Cách chạy (Installation)
 
 Mở [index.html](index.html) bằng trình duyệt có kết nối Internet để tải CSS và JavaScript của Bootstrap từ jsDelivr. Không cần cài thêm thư viện. Giữ hai thư mục `css/` và `js/` cạnh tệp HTML.

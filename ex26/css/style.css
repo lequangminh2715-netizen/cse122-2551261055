@@ -1,7 +1,35 @@
+:root {
+    --club-focus: #146c43;
+    --club-button-gap: 0.5rem;
+}
+
 .club-card {
     max-width: 720px;
 }
 
+.club-card button:focus-visible {
+    outline: 3px solid var(--club-focus);
+    outline-offset: 3px;
+}
+
 #ketQua {
     overflow-wrap: anywhere;
+}
+
+@media (max-width: 30rem) {
+    #frmClb .text-end {
+        display: grid;
+        gap: var(--club-button-gap);
+    }
+
+    #frmClb button[type="reset"] {
+        margin-inline-end: 0 !important;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --club-focus: #75e0ad;
+    }
 }
