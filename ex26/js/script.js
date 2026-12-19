@@ -23,12 +23,17 @@ form.addEventListener('submit', (event) => {
   for (const input of form.querySelectorAll('input[type="text"]')) {
     if (!input.value.trim()) {
       input.setCustomValidity('Vui lòng nhập nội dung khác khoảng trắng.');
-      input.reportValidity();
-      return;
     }
   }
 
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
+
   const data = new FormData(form);
+  const hoTen = data.get('fullName').trim();
+  const maSv = data.get('studentId').trim();
+  confirmation.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${data.get('className')}) | Kỹ năng: ${data.get('kn')}`;
   confirmation.classList.remove('d-none');
-  confirmation.textContent = `Đăng ký thành công! ${data.get('fullName').trim()} (${data.get('studentId').trim()}), lớp ${data.get('className')}. Kỹ năng yêu thích: ${data.get('kn')}. Email: ${data.get('email')}.`;
 });
