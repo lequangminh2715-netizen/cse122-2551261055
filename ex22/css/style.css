@@ -34,3 +34,76 @@ body {
     margin: 0;
     font-size: 1.5rem;
 }
+
+body, .the, .the h2, .cong-gat {
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.cong-gat {
+    flex: none;
+    width: 64px;
+    height: 32px;
+    padding: 4px;
+    border: 0;
+    border-radius: 16px;
+    background-color: var(--vien);
+    box-shadow: inset 0 0 0 1px #64748b;
+    cursor: pointer;
+}
+
+.cong-gat:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 4px;
+}
+
+.cham-tron {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #fff;
+    box-shadow: 0 1px 4px rgb(15 23 42 / 30%);
+    transition: transform 0.3s;
+}
+
+body.toi .cong-gat {
+    background-color: var(--nhan);
+    box-shadow: none;
+}
+
+body.toi .cham-tron {
+    transform: translateX(32px);
+}
+
+main {
+    display: grid;
+    gap: 14px;
+    margin: 22px 0 16px;
+}
+
+.the {
+    padding: 16px 20px;
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+}
+
+.the h2 {
+    margin: 0 0 6px;
+    color: var(--nhan);
+    font-size: 1.125rem;
+}
+
+p {
+    margin: 0;
+}
+
+footer {
+    font-size: 0.875rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body, .the, .the h2, .cong-gat, .cham-tron {
+        transition: none;
+    }
+}

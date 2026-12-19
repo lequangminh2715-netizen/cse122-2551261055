@@ -2,11 +2,11 @@
 
 Bài thực hành dùng biến CSS để định nghĩa hai bảng màu và JavaScript để chuyển giữa chúng bằng một nút gạt.
 
-## Tiến độ CSS – Phần 1/3
+## Giao diện – Hoàn thành CSS
 
 [index.html](index.html) đã có tiêu đề, nút gạt, ba thẻ nội dung và dòng trạng thái. HTML đặt lớp `toi` trên `body` và đặt `aria-checked="true"` cho nút gạt.
 
-[css/style.css](css/style.css) khai báo năm biến màu cho mỗi chế độ, áp dụng màu nền và màu chữ cho trang, đồng thời đặt tiêu đề và nút gạt ở hai đầu thanh trên cùng.
+[css/style.css](css/style.css) khai báo năm biến màu cho mỗi chế độ, định dạng ba thẻ nội dung và chân trang. Nút gạt rộng 64 px, cao 32 px. Chấm trắng trượt 32 px khi đổi lớp trên thân trang. Hiệu ứng chuyển màu và chuyển động được tắt khi thiết bị yêu cầu giảm chuyển động.
 
 ## Cài đặt và cách chạy (Installation)
 
@@ -24,8 +24,6 @@ Start-Process .\ex22\index.html
 
 ## Phần còn lại
 
-- **CSS 2/3** – Định dạng nút gạt và chấm tròn theo trạng thái sáng, tối.
-- **CSS 3/3** – Hoàn thiện thẻ nội dung, chân trang và hiệu ứng chuyển màu.
 - **JavaScript** – Chưa có `js/script.js`. Nút gạt chưa đổi giao diện và dòng trạng thái chưa tự cập nhật.
 
 ## Tác giả và liên hệ (Author / Contact)
