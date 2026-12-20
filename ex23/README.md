@@ -2,7 +2,17 @@
 
 Thư viện giới thiệu sáu địa danh Việt Nam. Mục tiêu của bài là dùng CSS để phóng to ảnh trong khung khi rê chuột và hiển thị tên địa danh ở đáy ảnh.
 
-## Giao diện – Hoàn thành CSS
+## Demo
+
+### Máy tính · 1280 px · Chế độ sáng
+
+![Sáu địa danh xếp thành hai hàng, mỗi hàng ba ảnh](images/desktop.png)
+
+### Điện thoại · 390 px · Chế độ tối
+
+<img src="images/mobile.png" width="260" alt="Sáu ảnh xếp dọc trên nền tối, tên địa danh ở đáy từng ảnh">
+
+## Cấu trúc bài làm
 
 [index.html](index.html) chứa sáu thẻ `figure`. Mỗi thẻ có một `img` với kích thước và mô tả thay thế, kèm `figcaption` ghi tên địa danh.
 
@@ -22,7 +32,14 @@ Thu hẹp cửa sổ trình duyệt để kiểm tra bố cục. Lưới có ba 
 
 Rê chuột lên ảnh để phóng to 1,12 lần trong khung. Tên địa danh đứng yên và các ô bên cạnh không dịch chuyển. Khi bật giảm chuyển động trên thiết bị, ảnh giữ nguyên kích thước. Trên màn hình cảm ứng, tên địa danh luôn hiển thị mà không cần chạm.
 
-Đối chiếu chú thích với tên ảnh trong thư mục `images/`.
+## Ghi chú kỹ thuật
+
+- Trang tự đổi màu theo `prefers-color-scheme` của thiết bị. Để thử, đổi chế độ sáng hoặc tối của hệ thống khi đang mở trang.
+- Khi thiết bị hỗ trợ rê chuột và người dùng không yêu cầu giảm chuyển động, ảnh phóng to trong 0,4 giây. Trên thiết bị chỉ có cảm ứng, trang ẩn hướng dẫn rê chuột và giữ chú thích ở đáy ảnh. Các hiệu ứng đều dùng CSS.
+- Ảnh đầu tải ngay. Năm ảnh còn lại dùng `loading="lazy"` để trình duyệt quyết định thời điểm tải khi ảnh gần vùng hiển thị. Cả sáu ảnh dùng `decoding="async"`.
+- Bộ ảnh hiện có cùng tên tệp và thứ tự địa danh với đề, nhưng hình chụp khác ảnh mẫu.
+
+## Danh sách ảnh
 
 | Chú thích | Tệp ảnh |
 | --- | --- |
