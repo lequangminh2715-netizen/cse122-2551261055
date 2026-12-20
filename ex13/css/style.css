@@ -64,3 +64,38 @@ body {
     color: var(--mau-loi-chao);
     font-size: clamp(1.5rem, 9vw, 4rem);
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .dong-ho, .loi-chao {
+        border-radius: 12px;
+    }
+
+    .loi-chao {
+        margin-inline: 3%;
+        padding-block: 12px;
+    }
+}
+
+@media (orientation: landscape) and (max-height: 420px) {
+    .khung-chinh {
+        width: min(100%, 150svh, 640px);
+        gap: 4svh;
+    }
+
+    .loi-chao {
+        font-size: min(12svh, 3rem);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --nen-trang: #10141c;
+        --nen-loi-chao: #202735;
+        --mau-loi-chao: #ff8585;
+    }
+}
