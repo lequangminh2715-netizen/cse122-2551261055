@@ -2,6 +2,19 @@
     --nen: #f6f9fd;
     --chu: #0f172a;
     --mo-ta: #475569;
+    --chu-anh: #fff;
+    --nen-phu: rgb(0 0 0 / 90%);
+    --bong: rgb(15 23 42 / 16%);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+        --nen: #0f172a;
+        --chu: #f8fafc;
+        --mo-ta: #cbd5e1;
+        --bong: rgb(0 0 0 / 45%);
+    }
 }
 
 body {
@@ -43,7 +56,7 @@ header p {
     overflow: hidden;
     margin: 0;
     border-radius: 12px;
-    box-shadow: 0 4px 14px rgb(15 23 42 / 16%);
+    box-shadow: 0 4px 14px var(--bong);
 }
 
 .o-anh img {
@@ -54,26 +67,31 @@ header p {
     transition: transform 0.4s ease;
 }
 
-.o-anh:hover img {
-    transform: scale(1.12);
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .o-anh:hover img {
+        transform: scale(1.12);
+    }
 }
 
 .lop-phu {
     position: absolute;
     inset: auto 0 0;
     padding: 36px 14px 10px;
-    background: linear-gradient(transparent, rgb(0 0 0 / 85%));
-    color: #fff;
-    font-weight: 600;
+    background: linear-gradient(transparent, var(--nen-phu));
+    color: var(--chu-anh);
+    font-weight: 400;
+    text-shadow: 0 1px 3px var(--nen-phu);
 }
 
 @media (prefers-reduced-motion: reduce) {
     .o-anh img {
         transition: none;
     }
+}
 
-    .o-anh:hover img {
-        transform: none;
+@media (hover: none), (prefers-reduced-motion: reduce) {
+    .huong-dan {
+        display: none;
     }
 }
 
@@ -84,6 +102,10 @@ header p {
 }
 
 @media (max-width: 480px) {
+    h1 {
+        font-size: 1.375rem;
+    }
+
     .luoi-anh {
         grid-template-columns: 1fr;
     }
