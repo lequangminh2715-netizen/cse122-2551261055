@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 17 – Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <form class="thedk" aria-labelledby="registration-title" aria-describedby="registration-note" novalidate>
+      <h1 id="registration-title">Đăng ký tài khoản</h1>
+      <p id="registration-note">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+      <label for="name">Họ và tên</label>
+      <input id="name" type="text" minlength="2" autocomplete="name" aria-describedby="name-msg" required>
+      <div id="name-msg" class="tb" aria-live="polite"></div>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" aria-describedby="email-msg" required>
+      <div id="email-msg" class="tb" aria-live="polite"></div>
+
+      <label for="password">Mật khẩu</label>
+      <input id="password" type="password" minlength="6" autocomplete="new-password" aria-describedby="password-msg" required>
+      <div id="password-msg" class="tb" aria-live="polite"></div>
+
+      <label for="confirm">Xác nhận mật khẩu</label>
+      <input id="confirm" type="password" autocomplete="new-password" aria-describedby="confirm-msg" required>
+      <div id="confirm-msg" class="tb" aria-live="polite"></div>
+
+      <button type="submit">Đăng ký</button>
+      <div role="status"></div>
+    </form>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
