@@ -1,6 +1,15 @@
 const dongHo = document.querySelector('.dong-ho');
 const loiChao = document.getElementById('loi-chao');
 const cacCapSo = document.querySelectorAll('.cap-so');
+const dauHaiCham = document.querySelectorAll('.hai-cham');
+const giamChuyenDong = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+function capNhatDauHaiCham() {
+  const nguon = giamChuyenDong.matches ? 'images/colon.svg' : 'images/haicham.gif';
+  dauHaiCham.forEach(anh => {
+    if (anh.getAttribute('src') !== nguon) anh.src = nguon;
+  });
+}
 
 function hienChuSo(anh, so) {
   if (anh.alt !== String(so)) {
@@ -30,5 +39,14 @@ function capNhat() {
   if (loiChao.textContent !== chao) loiChao.textContent = chao;
 }
 
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) capNhat();
+});
+window.addEventListener('pageshow', event => {
+  if (event.persisted) capNhat();
+});
+giamChuyenDong.addEventListener('change', capNhatDauHaiCham);
+
+capNhatDauHaiCham();
 capNhat();
 setInterval(capNhat, 1000);
