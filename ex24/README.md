@@ -2,6 +2,16 @@
 
 Trang giúp người học so sánh giá và quyền lợi của ba gói Starter, Pro và Team. Gói Pro nằm ở giữa và được đánh dấu **Phổ biến nhất**.
 
+## Demo
+
+### Máy tính · 1280 px
+
+![Ba gói có nút thẳng hàng, gói Pro ở giữa có viền chàm và được nâng lên 10 px](images/desktop.png)
+
+### Điện thoại · 390 px
+
+<img src="images/mobile.png" width="300" alt="Starter, Pro và Team xếp dọc, gói Pro giữ viền chàm">
+
 ## Cách chạy
 
 [index.html](index.html) đã có tên, giá, danh sách quyền lợi và nút minh họa cho từng gói. Mở tệp trực tiếp trong trình duyệt để xem nội dung. Bootstrap 6 là một nội dung học của gói Pro. Trang không nạp thư viện ngoài.
