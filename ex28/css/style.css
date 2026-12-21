@@ -1,0 +1,17 @@
+:root {
+  --slide-height: 360px;
+  --slide-background: #172033;
+}
+
+.container {
+  max-width: 900px;
+}
+
+#trinh {
+  background-color: var(--slide-background);
+}
+
+.carousel-item img {
+  height: var(--slide-height);
+  object-fit: cover;
+}
