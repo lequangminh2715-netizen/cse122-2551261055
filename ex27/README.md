@@ -1,8 +1,20 @@
 # Bài 27 – Danh lam thắng cảnh
 
+## Demo
+
+### Máy tính · 1280 px
+
+![Ba thẻ địa danh với các nút Chi tiết thẳng hàng và mục Kinh nghiệm du lịch đang mở](images/desktop.png)
+
+### Điện thoại · 390 px
+
+<img src="images/mobile.png" width="320" alt="Hộp thoại Hang Sơn Đoòng hiển thị lịch trình sau khi chọn Chi tiết">
+
 ## Giao diện và tương tác
 
-Ba thẻ địa danh dùng chung hộp thoại `#md`. Khi mở hộp thoại, sự kiện `show.bs.dialog` lấy tên và thông tin từ nút **Chi tiết**. Hai mục hỏi đáp dùng `details` cùng tên để mỗi lần chỉ mở một mục. Lịch trình và thông tin vé trong hộp thoại là ví dụ minh họa.
+Ba thẻ địa danh dùng chung hộp thoại `#md`. Khi mở hộp thoại, sự kiện `show.bs.dialog` lấy tên và thông tin từ nút **Chi tiết**. Hai mục hỏi đáp dùng `details` cùng tên để mỗi lần chỉ mở một mục.
+
+Lịch trình và ghi chú về vé chỉ dùng để minh họa. Hộp thoại chưa ghi giá vé cụ thể cho từng nơi. Khoảng tiền trong mục **Chi phí dự kiến** là chi phí chung cho chuyến đi.
 
 ## Cài đặt và sử dụng (Installation / Usage)
 
