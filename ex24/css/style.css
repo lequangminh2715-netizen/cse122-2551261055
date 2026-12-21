@@ -43,6 +43,7 @@ h1 {
 .plans {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
   gap: 20px;
   margin-top: 36px;
 }
@@ -94,10 +95,63 @@ h1 {
   line-height: 1.9;
 }
 
+.plan.hot {
+  border: 2px solid var(--accent);
+  padding: 25px 21px 15px;
+  transform: translateY(-10px);
+  box-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
+}
+
+.plan-button {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: var(--body);
+  font: inherit;
+  font-weight: 700;
+}
+
+.hot .plan-button {
+  background: var(--accent);
+  color: #fff;
+}
+
+.plan-button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.plan-button:hover {
+  background: var(--border);
+}
+
+.hot .plan-button:hover {
+  background: #4338ca;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .plan-button {
+    transition: background-color 0.2s, transform 0.2s;
+  }
+
+  .plan-button:active {
+    transform: scale(0.98);
+  }
+}
+
 @media (max-width: 768px) {
   .plans {
     grid-template-columns: 1fr;
     max-width: 440px;
     margin-inline: auto;
+    margin-top: 24px;
+  }
+
+  .plan.hot {
+    transform: none;
+    padding-bottom: 25px;
   }
 }
