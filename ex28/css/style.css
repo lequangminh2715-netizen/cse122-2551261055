@@ -1,6 +1,8 @@
 :root {
   --slide-height: 360px;
   --slide-background: #172033;
+  --focus-color: #075bb5;
+  --touch-size: 44px;
 }
 
 .container {
@@ -14,4 +16,61 @@
 .carousel-item img {
   height: var(--slide-height);
   object-fit: cover;
+}
+
+.carousel-item > .position-absolute {
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  margin-bottom: 4.5rem;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 80%);
+  text-wrap: balance;
+}
+
+.carousel-overlay-controls {
+  color-scheme: light;
+}
+
+.carousel-indicators {
+  filter: drop-shadow(0 1px 2px rgb(0 0 0 / 85%));
+}
+
+.carousel-overlay-controls button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--slide-background);
+}
+
+.nav-pills .nav-link:focus-visible,
+.tab-pane:focus-visible {
+  outline: 3px solid var(--focus-color);
+  outline-offset: 3px;
+}
+
+.tab-content {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 36rem) {
+  .carousel-overlay-controls .btn-icon {
+    min-width: var(--touch-size);
+    min-height: var(--touch-size);
+  }
+
+  .nav-pills {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-pills .nav-link {
+    min-height: var(--touch-size);
+    padding-inline: clamp(0.5rem, 3vw, 1rem);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --focus-color: #93c5fd;
+  }
 }
