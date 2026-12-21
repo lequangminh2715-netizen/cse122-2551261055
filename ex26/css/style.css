@@ -1,13 +1,21 @@
 :root {
     --club-focus: #146c43;
     --club-button-gap: 0.5rem;
+    --club-touch-size: 44px;
 }
 
 .club-card {
     max-width: 720px;
 }
 
-.club-card button:focus-visible {
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    row-gap: var(--club-button-gap);
+}
+
+.club-card :is(button, .radio, .check):focus-visible {
     outline: 3px solid var(--club-focus);
     outline-offset: 3px;
 }
@@ -16,13 +24,23 @@
     overflow-wrap: anywhere;
 }
 
-@media (max-width: 30rem) {
-    #frmClb .text-end {
-        display: grid;
-        gap: var(--club-button-gap);
+@media (max-width: 767.98px) {
+    .form-actions button,
+    .club-card :is(input, select).form-control {
+        min-height: var(--club-touch-size);
     }
 
-    #frmClb button[type="reset"] {
+    .club-card textarea {
+        resize: vertical;
+    }
+}
+
+@media (max-width: 30rem) {
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button[type="reset"] {
         margin-inline-end: 0 !important;
     }
 }

@@ -1,5 +1,11 @@
 const form = document.getElementById('frmClb');
 const confirmation = document.getElementById('ketQua');
+const identityFields = [form.elements.hoTen, form.elements.maSv];
+
+function validateIdentity(input) {
+  const onlySpaces = input.value.length > 0 && !input.value.trim();
+  input.setCustomValidity(onlySpaces ? 'Vui lòng nhập nội dung khác khoảng trắng.' : '');
+}
 
 function clearConfirmation() {
   confirmation.classList.add('d-none');
@@ -8,23 +14,21 @@ function clearConfirmation() {
 
 form.addEventListener('input', (event) => {
   clearConfirmation();
-  event.target.setCustomValidity('');
+  if (identityFields.includes(event.target)) {
+    validateIdentity(event.target);
+  }
 });
 
 form.addEventListener('reset', () => {
   clearConfirmation();
-  for (const input of form.querySelectorAll('input[type="text"]')) {
+  for (const input of identityFields) {
     input.setCustomValidity('');
   }
 });
 
 form.addEventListener('submit', (event) => {
   event.preventDefault();
-  for (const input of form.querySelectorAll('input[type="text"]')) {
-    if (!input.value.trim()) {
-      input.setCustomValidity('Vui lòng nhập nội dung khác khoảng trắng.');
-    }
-  }
+  identityFields.forEach(validateIdentity);
 
   if (!form.checkValidity()) {
     form.reportValidity();
