@@ -31,3 +31,20 @@ main {
   border-radius: 12px;
   box-shadow: 0 14px 34px #00000017;
 }
+
+h1 {
+  margin: 0;
+  color: var(--accent);
+  font-size: 21px;
+}
+
+p {
+  margin: 2px 0 18px;
+  color: #475569;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
