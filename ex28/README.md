@@ -26,7 +26,13 @@ Mở [index.html](index.html) bằng trình duyệt có kết nối Internet đ�
 
 [css/style.css](css/style.css) giới hạn chiều rộng nội dung ở 900 px. Ảnh cao 360 px và dùng `object-fit: cover` để giữ tỉ lệ khi cắt ảnh. Thu hẹp cửa sổ để kiểm tra chú thích luôn nằm phía trên hàng điều khiển. Ở chiều rộng tối đa 36 rem, các nút điều hướng và tab cao ít nhất 44 px để dễ chạm.
 
-Hộp chú thích có lớp `mb-12` theo đề. CSS riêng tăng khoảng cách dưới từ 3 rem lên 4,5 rem để chừa chỗ cho các nút điều hướng.
+## Ghi chú kỹ thuật
+
+Bootstrap 6 cung cấp các lớp `bg-1`, `fg-primary`, `carousel-overlay` và `nav-pills`. Các nút dùng `data-bs-target` để chọn bộ trình chiếu hoặc nội dung tab. JavaScript dạng module của Bootstrap xử lý chuyển ảnh và chuyển tab.
+
+Trên máy tính, lớp `mb-12` đặt chú thích cách đáy ảnh 3 rem (48 px ở cỡ chữ mặc định). Trên màn hình rộng tối đa 36 rem, CSS tăng khoảng cách lên 4,5 rem để chừa chỗ cho nút cảm ứng.
+
+Ảnh đầu được ưu tiên tải. Hai ảnh tiếp theo dùng `loading="lazy"`. Cả ba dùng `decoding="async"`. Ảnh Vịnh Hạ Long trong bộ tài nguyên hiện có là cảnh thuyền giữa các đảo đá, khác ảnh bãi biển trong mẫu.
 
 Dùng **Tab** để kiểm tra viền tiêu điểm trên các điều khiển. Trang tự chọn bảng màu sáng hoặc tối theo thiết bị.
 
