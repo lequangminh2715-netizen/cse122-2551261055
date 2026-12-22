@@ -1,11 +1,32 @@
 :root {
   --ink: #1e293b;
   --body: #334155;
-  --muted: #64748b;
+  --muted: #52647b;
   --accent: #4f46e5;
   --tint: #eef2ff;
   --surface: #fff;
   --border: #e2e8f0;
+  --page-end: #f8fafc;
+  --button: #f1f5f9;
+  --badge: var(--accent);
+  --focus: var(--accent);
+  --lift: 10px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #f8fafc;
+    --body: #e2e8f0;
+    --muted: #cbd5e1;
+    --tint: #1e2147;
+    --page-end: #0f172a;
+    --surface: #182235;
+    --border: #475569;
+    --button: #334155;
+    --badge: #c7d2fe;
+    --focus: #a5b4fc;
+  }
 }
 
 * {
@@ -15,7 +36,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(135deg, var(--tint), #f8fafc);
+  background: linear-gradient(135deg, var(--tint), var(--page-end));
   color: var(--body);
   font: 16px/1.5 system-ui, sans-serif;
 }
@@ -64,7 +85,7 @@ h1 {
   padding: 3px 14px;
   border-radius: 999px;
   background: var(--tint);
-  color: var(--accent);
+  color: var(--badge);
   font-size: 0.8125rem;
   font-weight: 750;
   letter-spacing: 0.04em;
@@ -97,8 +118,8 @@ h1 {
 
 .plan.hot {
   border: 2px solid var(--accent);
-  padding: 25px 21px 15px;
-  transform: translateY(-10px);
+  padding: 25px 21px calc(25px - var(--lift));
+  transform: translateY(calc(-1 * var(--lift)));
   box-shadow: 0 18px 36px rgba(79, 70, 229, 0.22);
 }
 
@@ -108,7 +129,7 @@ h1 {
   padding: 10px 12px;
   border: 0;
   border-radius: 8px;
-  background: #f1f5f9;
+  background: var(--button);
   color: var(--body);
   font: inherit;
   font-weight: 700;
@@ -120,7 +141,7 @@ h1 {
 }
 
 .plan-button:focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 3px solid var(--focus);
   outline-offset: 4px;
 }
 
