@@ -1,0 +1,33 @@
+:root {
+  --accent: #c2410c;
+  --error: #dc2626;
+  --valid: #16a34a;
+  --error-bg: #fef2f2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff7ed;
+  color: #334155;
+  font: 14px/1.4 Arial, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 20px 12px;
+}
+
+.thedk {
+  width: min(560px, 100%);
+  min-width: 0;
+  padding: clamp(16px, 4vw, 26px);
+  background: #fff;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  box-shadow: 0 14px 34px #00000017;
+}
