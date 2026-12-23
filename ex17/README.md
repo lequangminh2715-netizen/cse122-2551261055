@@ -35,6 +35,16 @@ Start-Process .\ex17\index.html
 4. Nhập đủ thông tin theo bảng và nhấn Enter. Trang hiện **✓ Tất cả thông tin đều hợp lệ.**
 5. Thay đổi mật khẩu. Thông báo thành công biến mất và ô xác nhận được kiểm tra lại ngay.
 
+## Kiểm thử giá trị biên
+
+| Trường | Dữ liệu thử | Kết quả mong đợi |
+|---|---|---|
+| Họ và tên | Một chữ A giữa hai khoảng trắng | Báo thiếu ký tự |
+| Họ và tên | An | Hợp lệ |
+| Email | an..nv@tlu.edu.vn | Báo sai định dạng |
+| Mật khẩu | 12345 rồi thêm 6 | Chuyển từ lỗi sang hợp lệ |
+| Xác nhận | Abc123 khi mật khẩu là abc123 | Báo không khớp do khác chữ hoa |
+
 ## Ghi chú kỹ thuật
 
 - [index.html](index.html) liên kết từng ô với nhãn và thông báo qua `for` và `aria-describedby`.
