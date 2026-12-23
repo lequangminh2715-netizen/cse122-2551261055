@@ -1,0 +1,8 @@
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+}
+
+main.col {
+  min-width: 0;
+}
