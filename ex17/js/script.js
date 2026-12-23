@@ -56,3 +56,11 @@ form.addEventListener('submit', (event) => {
   }
   result.textContent = '✓ Tất cả thông tin đều hợp lệ.';
 });
+
+form.addEventListener('input', (event) => {
+  result.textContent = '';
+  validate(event.target);
+  if (event.target === password && (confirmation.value || confirmation.hasAttribute('aria-invalid'))) {
+    validate(confirmation);
+  }
+});
