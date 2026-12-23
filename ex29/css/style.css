@@ -1,0 +1,33 @@
+:root {
+  --results-width: 900px;
+  --results-focus: #0068ce;
+  --results-padding: 1rem;
+}
+
+.container {
+  max-width: var(--results-width);
+}
+
+.table {
+  min-width: 640px;
+}
+
+.table tbody th {
+  font-weight: normal;
+}
+
+.table-responsive:focus-visible,
+.page-link:focus-visible {
+  outline: 2px solid var(--results-focus);
+  outline-offset: -2px;
+}
+
+@media (max-width: 575.98px) {
+  .card-body.p-7 {
+    padding: var(--results-padding);
+  }
+
+  .pagination .page-link {
+    padding-inline: 0.55rem;
+  }
+}
