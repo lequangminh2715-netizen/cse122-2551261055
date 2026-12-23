@@ -31,3 +31,13 @@
     padding-inline: 0.55rem;
   }
 }
+
+.pagination .page-link {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pagination .page-link {
+    transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease;
+  }
+}
