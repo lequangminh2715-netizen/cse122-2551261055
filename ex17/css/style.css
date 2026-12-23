@@ -76,3 +76,37 @@ button:hover { background: #9a3412; }
   outline: 3px solid #fdba74;
   outline-offset: 2px;
 }
+
+.tb {
+  min-height: 1.4em;
+  margin: 5px 0 12px;
+}
+
+input.loi {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+input.ok {
+  border-color: var(--valid);
+  background: #fff;
+}
+
+.tb.loi { color: var(--error); }
+.tb.ok { color: var(--valid); }
+
+@media (max-width: 480px) {
+  main {
+    padding: 12px;
+  }
+
+  .tb {
+    margin-bottom: 8px;
+  }
+}
+
+[role="status"]:not(:empty) {
+  margin-top: 12px;
+  color: #166534;
+  text-align: center;
+}
