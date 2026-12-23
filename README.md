@@ -37,7 +37,7 @@ Nếu đã cài Node.js và npm, chạy lệnh sau từ thư mục chứa [packa
 npm start
 ```
 
-Lệnh này gọi `npx serve .`. Lần đầu, npm có thể yêu cầu tải gói `serve`. Mở địa chỉ HTTP mà terminal hiển thị, thường là [localhost:3000](http://localhost:3000/). Đây là máy chủ phát triển trên máy của bạn. Nếu cổng 3000 đang được dùng, thay bằng cổng thực tế trong các ví dụ [bài 19](http://localhost:3000/ex19/) và [bài 24](http://localhost:3000/ex24/). Nhấn **Ctrl+C** để dừng máy chủ.
+Lệnh này gọi `npx serve .`. Lần đầu, npm có thể yêu cầu tải gói `serve`. Mở địa chỉ HTTP mà terminal hiển thị, thường là `localhost:3000/`. Đây là máy chủ phát triển trên máy của bạn. Nếu cổng 3000 đang được dùng, thay bằng cổng thực tế trong các ví dụ bài 19 `localhost:3000/ex19/` và bài 24 `localhost:3000/ex24/`. Nhấn **Ctrl+C** để dừng máy chủ.
 
 ## Cấu trúc thư mục
 
