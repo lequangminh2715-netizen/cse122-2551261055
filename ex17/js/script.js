@@ -30,3 +30,29 @@ const checks = {
     return value === password.value ? '' : 'Mật khẩu xác nhận không khớp';
   }
 };
+
+function validate(input) {
+  const error = checks[input.id](input.value, input);
+  const message = document.getElementById(input.id + '-msg');
+  const state = error ? 'loi' : 'ok';
+
+  input.classList.remove('ok', 'loi');
+  input.classList.add(state);
+  input.setAttribute('aria-invalid', String(Boolean(error)));
+  message.className = 'tb ' + state;
+  message.textContent = error ? '✗ ' + error : '✓ Hợp lệ';
+  return !error;
+}
+
+const result = form.querySelector('[role="status"]');
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  result.textContent = '';
+  const errors = [...form.querySelectorAll('input')].filter(input => !validate(input));
+  if (errors.length) {
+    errors[0].focus();
+    return;
+  }
+  result.textContent = '✓ Tất cả thông tin đều hợp lệ.';
+});
