@@ -35,6 +35,8 @@ Start-Process .\ex29\index.html
 3. Thu hẹp cửa sổ xuống 375 px. Cuộn ngang trong bảng để xem cột **Trạng thái**. Tiêu đề và thanh phân trang vẫn nằm trong chiều rộng trang.
 4. Bấm **2**, sau đó **Sau** để đến trang 3. Nút **Sau** bị khóa ở trang cuối. Bấm **Trước** rồi chọn **1** để kiểm tra nút **Trước** bị khóa ở trang đầu.
 5. Dùng Tab để di chuyển và Enter để chọn trang. Chỉ một mục được tô xanh và có `aria-current="page"` tại mỗi thời điểm.
+6. Ở 375 px, nhấn Tab đến khi bảng có viền xanh. Dùng phím mũi tên trái và phải để xem các cột mà không cuộn cả trang.
+7. Khi dùng trình đọc màn hình, chọn trang **2** và kiểm tra thông báo “Trang 2 trên 3.” Chọn lại trang hiện tại sẽ không phát thêm thông báo.
 
 ## Phạm vi phân trang
 
