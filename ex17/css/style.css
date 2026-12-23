@@ -110,3 +110,9 @@ input.ok {
   color: #166534;
   text-align: center;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  input, button {
+    transition: border-color 150ms ease, background-color 150ms ease;
+  }
+}
