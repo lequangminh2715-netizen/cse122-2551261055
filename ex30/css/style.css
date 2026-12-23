@@ -6,3 +6,18 @@
 main.col {
   min-width: 0;
 }
+
+:root {
+  --sidebar-focus: #fff;
+  --sidebar-hover: rgb(255 255 255 / 10%);
+}
+
+.sidebar .nav-link:not(.active):is(:hover, :focus-visible) {
+  background-color: var(--sidebar-hover);
+  color: var(--sidebar-focus);
+}
+
+.sidebar .nav-link:focus-visible {
+  outline: 2px solid var(--sidebar-focus);
+  outline-offset: -2px;
+}
