@@ -83,6 +83,7 @@
             <li class="page-item"><a class="page-link" data-step="1" href="#page-2">Sau</a></li>
           </ul>
         </nav>
+        <div id="page-status" class="visually-hidden" role="status" aria-live="polite"></div>
       </div>
     </section>
   </main>
@@ -91,7 +92,7 @@
     const pagination = document.querySelector('.pagination');
     const pages = [...pagination.querySelectorAll('[data-page]')];
     const [previous, next] = pagination.querySelectorAll('[data-step]');
-    let current = 1;
+    const pageStatus = document.getElementById('page-status');
 
     function setTarget(link, page) {
       const disabled = page < 1 || page > pages.length;
@@ -106,7 +107,6 @@
     }
 
     function selectPage(page) {
-      current = page;
       pages.forEach((link, index) => {
         const active = index + 1 === page;
         link.parentElement.classList.toggle('active', active);
@@ -115,6 +115,7 @@
       });
       setTarget(previous, page - 1);
       setTarget(next, page + 1);
+      pageStatus.textContent = 'Trang ' + page + ' trên ' + pages.length + '.';
     }
 
     pagination.addEventListener('click', event => {
@@ -122,8 +123,11 @@
       if (!link) return;
       event.preventDefault();
       if (!link.hasAttribute('href')) return;
-      selectPage(Number(link.dataset.page) || current + Number(link.dataset.step));
-      if (!link.hasAttribute('href')) pages[current - 1].focus();
+      const current = Number(pagination.querySelector('[aria-current]').dataset.page);
+      const target = Number(link.dataset.page) || current + Number(link.dataset.step);
+      if (target === current) return;
+      selectPage(target);
+      if (!link.hasAttribute('href')) pages[target - 1].focus();
     });
   </script>
 </body>
