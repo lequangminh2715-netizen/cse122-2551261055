@@ -57,3 +57,34 @@ main .card-body {
   --bs-progress-height: 6px;
   margin-top: auto;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+
+    --panel: #1e293b;
+    --panel-text: #f1f5f9;
+    --divider: #475569;
+  }
+
+  .sidebar.bg-inverse { background-color: #151a22; }
+
+  body.bg-1 {
+    background-color: #0f172a;
+    color: var(--panel-text);
+  }
+
+  main .card,
+  #chapters .card-header,
+  #chapters .list-group-item {
+    background-color: var(--panel);
+    color: var(--panel-text);
+    border-color: var(--divider);
+  }
+
+  main .progress { background-color: var(--divider); }
+  main .fg-3 { color: #cbd5e1; }
+  main .fg-primary { color: #7dd3fc; }
+  main .fg-success { color: #6ee7b7; }
+  main .fg-warning { color: #fcd34d; }
+  main .fg-danger { color: #fda4af; }
+}
