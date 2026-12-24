@@ -46,3 +46,14 @@ main > header,
   flex-wrap: wrap;
   gap: 0.5rem;
 }
+
+main .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+  margin-top: auto;
+}
