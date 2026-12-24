@@ -2,7 +2,7 @@
 
 Trang tổng hợp số sinh viên, tình hình nộp bài, điểm trung bình và tiến độ học bốn chương của học phần Web.
 
-## Tiến độ – Khung HTML và thanh điều hướng
+## Bố cục và dữ liệu
 
 [index.html](index.html) dùng Bootstrap 6.0.0-alpha.2 để dựng thanh điều hướng, vùng nội dung chính, bốn thẻ thống kê và danh sách tiến độ theo chương. Các liên kết trong menu dẫn đến các vùng trên cùng trang. Dữ liệu là số liệu mẫu. Nút **+ Thêm bài tập** chỉ minh họa giao diện.
 
@@ -31,9 +31,17 @@ Start-Process .\ex30\index.html
 
 [css/style.css](css/style.css) đặt thanh bên rộng 230 px từ 768 px trở lên. Trên màn hình nhỏ hơn, menu nằm trên nội dung và chia thành hai cột. Dùng phím Tab để kiểm tra viền trắng quanh liên kết đang nhận tiêu điểm.
 
-## Phần còn lại
+## Demo
 
-Tinh chỉnh bốn thẻ thống kê, đặt thanh tiến độ cao 6 px và kiểm tra danh sách chương trên màn hình hẹp. Bổ sung ảnh demo sau khi hoàn thiện giao diện.
+![Bảng điều khiển ở 1280 px](images/desktop.png)
+
+[Xem trên điện thoại ở 375 px](images/mobile.png) · [Xem chế độ tối](images/dark.png)
+
+## Kiểm tra giao diện
+
+- Bật chế độ tối của hệ điều hành để kiểm tra màu chữ, nền thẻ và thanh bên.
+- Bốn thanh tiến độ cao 6 px. Chiều rộng phần màu khớp với giá trị aria-valuenow của từng thanh.
+- Tiêu đề và các dòng chương dùng Flexbox để căn hai đầu và tự xuống dòng khi thiếu chỗ.
 
 ## Tác giả và liên hệ (Author / Contact)
 
